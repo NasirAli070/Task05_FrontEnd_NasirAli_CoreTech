@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  body {
+    background: #f1f5f9;
+  }
+  
+  .navbar {
+    background: #020617;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .navbar a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+  }
+  
+  .hero {
+    display: flex;
+    padding: 60px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .hero-text {
+    max-width: 450px;
+  }
+  
+  .hero button {
+    margin-top: 20px;
+    padding: 12px 24px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .slider {
+    width: 350px;
+  }
+  
+  .slide {
+    width: 100%;
+    display: none;
+  }
+  
+  .slide.active {
+    display: block;
+  }
+  
+  .services, .page, .contact {
+    padding: 60px;
+    text-align: center;
+  }
+  
+  .cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+  }
+  
+  .card {
+    background: white;
+    width: 260px;
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+  }
+  
+  .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+  }
+  
+  .card img {
+    width: 80px;
+    margin-bottom: 15px;
+  }
+  
+  form input, form textarea {
+    width: 320px;
+    padding: 12px;
+    margin: 10px 0;
+  }
+  
+  footer {
+    background: #020617;
+    color: white;
+    text-align: center;
+    padding: 15px;
+  }
+  
+  @media (max-width: 768px) {
+    .hero {
+      flex-direction: column;
+    }
+    .cards {
+      flex-direction: column;
+    }
+  }
+  
